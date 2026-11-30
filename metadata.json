@@ -1,0 +1,6 @@
+{
+  "name": "Ira AI",
+  "description": "A friendly, emotionally intelligent multilingual AI companion with a real-time 3D VRM avatar, persistent memory, voice conversation, and creative studio.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
